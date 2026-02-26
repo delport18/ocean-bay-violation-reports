@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1230 803.46">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        isolation: isolate;
+      }
+
+      .cls-2 {
+        font-family: Arial-BoldMT, Arial;
+        font-size: 40px;
+        font-weight: 700;
+      }
+
+      .cls-6 {
+        fill: #003690;
+      }
+
+      .cls-6, .cls-4, .cls-7, .cls-8 {
+        stroke: #000;
+      }
+
+      .cls-9 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-10 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-11 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-12 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-13 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-3 {
+        font-size: 20px;
+      }
+
+      .cls-3, .cls-4, .cls-5 {
+        font-family: ArialMT, Arial;
+      }
+
+      .cls-14 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-15 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-4 {
+        stroke-width: .5px;
+      }
+
+      .cls-4, .cls-7 {
+        fill: none;
+      }
+
+      .cls-4, .cls-5 {
+        font-size: 18px;
+      }
+
+      .cls-8 {
+        fill: #ed1c24;
+      }
+    </style>
+    <image id="image-4" width="1184" height="74" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABKAAAABKCAYAAACMySxLAAAACXBIWXMAAAsSAAALEgHS3X78AAABe0lEQVR4nO3YsQ0AMAjAMPj/6HZnrwDVviBzIgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP6V3QHF6Q4AAAAAWG7a7wEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXrnGqgEChENbLAAAAABJRU5ErkJggg=="/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g class="cls-1">
+      <text class="cls-2" transform="translate(13.99 34.32)"><tspan class="cls-12" x="0" y="0">Housing Maintenance </tspan><tspan class="cls-15" x="409.29" y="0">V</tspan><tspan class="cls-13" x="434.49" y="0">iolations at Ocean Bay</tspan><tspan class="cls-10" x="846.79" y="0"> </tspan><tspan class="cls-13" x="855.66" y="0">Apartments</tspan></text>
+    </g>
+    <g class="cls-1">
+      <text class="cls-3" transform="translate(13.99 83.25)"><tspan x="0" y="0">Maintenance violations newly filed for each yea</tspan><tspan class="cls-14" x="418.02" y="0">r</tspan><tspan x="423.57" y="0">, as provided by the Department of Buildings.</tspan></text>
+    </g>
+    <line class="cls-7" x1="82.9" y1="679.63" x2="1193.17" y2="679.63"/>
+    <use id="image" class="cls-1" transform="translate(46 489.62)" xlink:href="#image-4"/>
+    <use id="image-2" data-name="image" class="cls-1" transform="translate(46 336.62)" xlink:href="#image-4"/>
+    <use id="image-3" data-name="image" class="cls-1" transform="translate(46 183.62)" xlink:href="#image-4"/>
+    <image class="cls-1" width="111" height="397" transform="translate(0 173.62)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAG8AAAGNCAYAAAAfPi9dAAAACXBIWXMAAAsSAAALEgHS3X78AAACX0lEQVR4nO3Y0Y6jMAwFUFr1/3+ZfWmliI0TyIyI0znnpRJwKyuuU2DbAAAAAAAAAAAAAAAAAAAAAMjjMbuAjj043qr7rsx0mYuLFvSjVnsvU8uNZFJ4zS4g8FnQVoP24HwvFxn9MXDRvv2/sLVjvdxIJo3n7AIGpFzIGbJum0fHhqX8D7rbipO3bYm3sjutMnnRHWLrpuXrrTp5f7ZhpazNsy2ekLV5H1EDa8cfjXPl8XJqRzJppCzq7a63Jcu+YUlZ1EFrys5e38uNZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH7qMbuAE/bgeFT71etHM9NlLi5a0NKx/rsyKbxmFxAoF7S2cHvxWTvfykRGMlM9ZxfQEf3iWwvdy5QNGcmkkXXyUm5T2WSfvEhvYv6EFZuncW+rNU/jCln/8440rWKFydO4Be3b9Vv0ViY6N5JJIeu2WXsWi/zWw3XaJkVW2Dav6G2tZ9/GXDkPAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACTPWYXcNH+/mzVvQfHfzszXeriDsoFjuqOmlA6ZkcyKbxmF3DSmQUu1Ra79x0jmameswvo2LdzW+Xn2tZ1j8N1o5k0Vpi8lFtWBtknT+MasjePBs1bmOYtTPMW9k3N693W1x4LRjJprPCoMGLkuSzls1zLN03etvUnpHZ+JAMAAAAAAAAAAAAAAAAAAAAAAACr+QfCSWBBKhzA8AAAAABJRU5ErkJggg=="/>
+    <rect class="cls-6" x="125.01" y="644.45" width="114.86" height="35.17"/>
+    <rect class="cls-6" x="308.78" y="433.43" width="114.86" height="246.2"/>
+    <rect class="cls-6" x="492.55" y="468.6" width="114.86" height="211.02"/>
+    <rect class="cls-8" x="676.32" y="436.49" width="114.86" height="243.14"/>
+    <rect class="cls-8" x="860.09" y="387.56" width="114.86" height="292.07"/>
+    <rect class="cls-8" x="1043.86" y="194.88" width="114.86" height="484.74"/>
+    <g>
+      <g class="cls-1">
+        <text class="cls-5" transform="translate(158.59 717.85)"><tspan x="0" y="0">2017</tspan></text>
+        <text class="cls-4" transform="translate(158.59 717.85)"><tspan x="0" y="0">2017</tspan></text>
+      </g>
+      <g class="cls-1">
+        <text class="cls-5" transform="translate(342.36 717.85)"><tspan x="0" y="0">2018</tspan></text>
+        <text class="cls-4" transform="translate(342.36 717.85)"><tspan x="0" y="0">2018</tspan></text>
+      </g>
+      <g class="cls-1">
+        <text class="cls-5" transform="translate(526.13 717.85)"><tspan x="0" y="0">2019</tspan></text>
+        <text class="cls-4" transform="translate(526.13 717.85)"><tspan x="0" y="0">2019</tspan></text>
+      </g>
+      <g class="cls-1">
+        <text class="cls-5" transform="translate(709.9 717.85)"><tspan x="0" y="0">2020</tspan></text>
+        <text class="cls-4" transform="translate(709.9 717.85)"><tspan x="0" y="0">2020</tspan></text>
+      </g>
+      <g class="cls-1">
+        <text class="cls-5" transform="translate(893.67 717.85)"><tspan x="0" y="0">2021</tspan></text>
+        <text class="cls-4" transform="translate(893.67 717.85)"><tspan x="0" y="0">2021</tspan></text>
+      </g>
+      <g class="cls-1">
+        <text class="cls-5" transform="translate(1077.44 717.85)"><tspan x="0" y="0">2022</tspan></text>
+        <text class="cls-4" transform="translate(1077.44 717.85)"><tspan x="0" y="0">2022</tspan></text>
+      </g>
+    </g>
+    <g>
+      <g class="cls-1">
+        <text class="cls-5" transform="translate(479.36 302.14)"><tspan x="0" y="0">June 2019 - </tspan><tspan class="cls-9" x="100.07" y="0">P</tspan><tspan x="110.74" y="0">AC</tspan><tspan class="cls-11" x="135.75" y="0">T</tspan></text>
+      </g>
+      <g class="cls-1">
+        <text class="cls-5" transform="translate(484.09 324.1)"><tspan x="0" y="0">Renovations are</tspan></text>
+      </g>
+      <g class="cls-1">
+        <text class="cls-5" transform="translate(513.25 345.78)"><tspan x="0" y="0">complete</tspan></text>
+      </g>
+    </g>
+    <line class="cls-7" x1="549.98" y1="355.44" x2="549.98" y2="679.63"/>
+    <g class="cls-1">
+      <text class="cls-5" transform="translate(19.99 797.37)"><tspan x="0" y="0">Chart: Delwin Portillo • Source: NYC OpenData • Created with Datawrapper</tspan></text>
+      <text class="cls-4" transform="translate(19.99 797.37)"><tspan x="0" y="0">Chart: Delwin Portillo • Source: NYC OpenData • Created with Datawrapper</tspan></text>
+    </g>
+  </g>
+</svg>
